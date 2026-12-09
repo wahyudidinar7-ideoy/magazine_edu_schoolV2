@@ -1,0 +1,6 @@
+{
+  "name": "MAGAZINE EDU SCHOOL",
+  "description": "Personal School Magazine Production Studio — From Ideas to Printed Magazine. Studio kerja digital untuk perencanaan edisi, penulisan artikel, editor layout visual, prepress, ekspor PDF siap cetak, dan kit integrasi Blogger + Google Apps Script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
